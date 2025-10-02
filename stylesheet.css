@@ -1,0 +1,42 @@
+header {
+    color: blueviolet;
+    background-color: violet;
+    text-align: center;
+}
+
+nav {
+    background-color: aquamarine;
+    color: beige;
+    text-align: center;
+}
+
+article {
+    text-align: center;
+    font-style: oblique;
+    Background-color: orange;
+}
+
+aside {
+    text-align:center;
+    font-style: oblique;
+    background-color: chartreuse;
+}
+
+footer {
+    color: blue;
+    text-align: center;
+}
+
+body {
+    background-color: crimson;
+}
+
+img {
+    position: absolute;
+    left: 30px;
+    bottom: 0px;
+}
+
+
+
+
